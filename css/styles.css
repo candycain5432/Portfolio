@@ -875,6 +875,36 @@ a.step-pic { cursor: zoom-in; }
 .life-tiles > :nth-child(2) { rotate: 1.2deg; }
 .life-tiles > :nth-child(3) { rotate: -1.6deg; margin-top: 24px; }
 
+/* the way into the personal site: a manila case file with a tab and one stamp */
+.door {
+  --manila: #dcc08a;
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 22px 48px;
+  margin-top: 84px; padding: 42px 46px 40px; border: 2px solid var(--ink); border-radius: 4px 22px 22px 22px;
+  background: var(--manila); rotate: -.6deg; box-shadow: 0 18px 36px rgb(21 32 43 / .16);
+  transition: rotate .3s var(--pop), box-shadow .3s var(--ease);
+}
+.door[hidden] { display: none; }
+.door:hover { rotate: 0deg; box-shadow: 0 24px 44px rgb(21 32 43 / .22); }
+.door-tab {
+  position: absolute; left: -2px; bottom: 100%; margin: 0; padding: 0 20px; height: 34px; border: 2px solid var(--ink); border-bottom: 0;
+  border-radius: 12px 16px 0 0; background: var(--manila); font: 700 .75rem/32px var(--mono); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
+}
+.door-stamp {
+  position: absolute; right: 40px; top: 28px; margin: 0; padding: 4px 12px; border: 3px solid #b3261e; border-radius: 4px; color: #b3261e;
+  font: 800 .9375rem/1 var(--mona); letter-spacing: .16em; text-transform: uppercase; rotate: -8deg; opacity: .8; mix-blend-mode: multiply; pointer-events: none;
+}
+.door .tile-label { color: #4b3c25; }
+.door-title { margin: 12px 0 0; font: 800 clamp(2rem, 4.2vw, 3.3rem)/1 var(--mona); font-stretch: 110%; letter-spacing: -.03em; text-wrap: balance; }
+.door-text { max-width: 54ch; margin: 14px 0 0; color: #3d3121; font-size: 1.0625rem; }
+.door-go { display: grid; justify-items: start; gap: 10px; }
+.door-btn::after { content: ""; position: absolute; inset: -36px 0 0; }   /* the whole folder, tab included, is the link */
+.door-url { margin: 0; font: 700 .75rem/1 var(--mono); letter-spacing: .06em; color: #4b3c25; }
+@media (max-width: 760px) {
+  .door { grid-template-columns: minmax(0, 1fr); margin-top: 72px; padding: 34px 22px 28px; rotate: -.4deg; }
+  .door-stamp { right: 16px; top: 18px; font-size: .75rem; padding: 3px 8px; border-width: 2.5px; }
+  .door-title { margin-top: 26px; }
+}
+
 .tile { padding: 26px 26px 24px; border: 2px solid var(--ink); border-radius: 26px; background: var(--c, var(--paper)); }
 .tile-label { margin: 0; font: 700 .6875rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
 .tile-text { margin: 10px 0 0; color: var(--ink-2); }

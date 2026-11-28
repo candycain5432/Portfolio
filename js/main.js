@@ -386,6 +386,25 @@
       </div>`,
     ].join("");
 
+    // The way into the personal site: a manila case file. The button is the link,
+    // stretched over the whole folder so anywhere on it works.
+    const site = F.site, door = $("#lifeDoor");
+    if (site && site.href && door) {
+      door.innerHTML = `
+        <p class="door-tab">${t(site.tab)}</p>
+        <p class="door-stamp" aria-hidden="true">Classified</p>
+        <div class="door-in">
+          <p class="tile-label">${t(site.label)}</p>
+          <h3 class="door-title">${t(site.title)}</h3>
+          <p class="door-text">${t(site.text)}</p>
+        </div>
+        <div class="door-go">
+          <a class="btn btn-ink door-btn" href="${esc(site.href)}">${t(site.cta)}<span aria-hidden="true">&nbsp;↗</span></a>
+          <p class="door-url">${esc(site.href.replace(/^https?:\/\//, ""))}</p>
+        </div>`;
+      door.hidden = false;
+    }
+
     // The needle starts full and drains to nearly empty when you scroll to it.
     const g = $("#fuel .gauge-needle");
     if (!g) return;

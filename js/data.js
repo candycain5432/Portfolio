@@ -37,6 +37,7 @@ window.PORTFOLIO = {
       { label: "YouTube", href: "https://www.youtube.com/@CandyCain5432" },
       { label: "Discord", href: "https://discord.com/users/948328159475007509" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/william-cain-98458b448/" },
+      { label: "Off the clock", href: "https://life.williamcain.net" },
       { label: "Ko-fi", href: "https://ko-fi.com/williamcain" },
     ],
   },
@@ -651,6 +652,15 @@ window.PORTFOLIO = {
       note: "",
     },
     fuel: { title: "Fuel", text: "Runs on Red Bull. Currently running low.", cta: "Refuel me on Ko-fi" },
+    // The way into the personal site, at the end of this section: a manila case file.
+    site: {
+      href: "https://life.williamcain.net",
+      tab: "864 · off the clock",
+      label: "The personal site",
+      title: "There's a whole site for this",
+      text: "Every hobby I have gets a file and a review out of five stars: mountain biking, F1, the range, flying, games, music, and my pets. You'll have to log in first. The password's on a sticky note.",
+      cta: "Open the files",
+    },
   },
 
   /* "3D animation". Each video: a YouTube id, a still from it, and a label. The first is
