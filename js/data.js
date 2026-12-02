@@ -37,6 +37,7 @@ window.PORTFOLIO = {
       { label: "YouTube", href: "https://www.youtube.com/@CandyCain5432" },
       { label: "Discord", href: "https://discord.com/users/948328159475007509" },
       { label: "LinkedIn", href: "https://www.linkedin.com/in/william-cain-98458b448/" },
+      { label: "life.williamcain.net", href: "https://life.williamcain.net" },
       { label: "Ko-fi", href: "https://ko-fi.com/williamcain" },
     ],
   },
@@ -606,6 +607,12 @@ window.PORTFOLIO = {
 
   // "Off the clock".
   life: {
+    // The button under this section that goes to the life site.
+    more: {
+      href: "https://life.williamcain.net",
+      label: "See more of my life",
+      note: "This is the short version. The rest lives on my life site.",
+    },
     mtb: {
       label: "Off-road",
       title: "Mountain biking",

@@ -307,6 +307,7 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .2em;
 }
 .intro { max-width: 44ch; margin: 18px 0 0; color: var(--ink-2); }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 28px; }
+.cta-life { flex-basis: 100%; }
 .looking { display: flex; align-items: center; gap: 8px; flex-basis: 100%; margin: 6px 0 0; font-size: 1.375rem; color: var(--orange-deep); rotate: -1.5deg; transform-origin: left; }
 .looking .arr { --a: -125deg; }
 

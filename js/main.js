@@ -370,6 +370,14 @@
       </svg>`;
     })();
 
+    if (F.more?.href) {
+      const more = $("#lifeMore");
+      more.hidden = false;
+      more.innerHTML = `${F.more.note ? `<p class="hand">${t(F.more.note)}</p>` : ""}
+        <a class="btn btn-fuel btn-big" href="${esc(F.more.href)}" target="_blank" rel="noopener">${t(F.more.label || "See more")}<span aria-hidden="true">&nbsp;↗</span></a>
+        <span class="photo-more-url">${esc(F.more.href.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</span>`;
+    }
+
     $("#lifeTiles").innerHTML = [
       `<div class="tile tile--quote"><p class="tile-label">Philosophy</p><blockquote>${t(ph.quote)}</blockquote>${ph.by ? `<p class="quote-by">— ${t(ph.by)}</p>` : ""}${ph.note ? `<p class="tile-text">${t(ph.note)}</p>` : ""}</div>`,
       `<div class="tile tile--fuel" id="fuel"><p class="tile-label">${t(fuel.title)}</p>${gauge}<p class="tile-text">${t(fuel.text)}</p>${kofi ? `<a class="btn btn-fuel" href="${esc(kofi)}" target="_blank" rel="noopener">${t(fuel.cta)}<span aria-hidden="true">&nbsp;↗</span></a>` : ""}</div>`,
