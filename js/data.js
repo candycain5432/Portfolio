@@ -454,7 +454,7 @@ window.PORTFOLIO = {
 
   // The scrolling strip under the top section.
   marquee: [
-    "Python", "JavaScript", "Lua", "Arduino", "Plane spotting", "Mountain biking",
+    "Python", "JavaScript", "TypeScript", "Lua", "Arduino", "Plane spotting", "Mountain biking",
     "Philosophy", "Red Bull", "Arch Linux", "Photography", "Homelab", "Roblox", "Always learning",
   ],
 
@@ -749,7 +749,7 @@ window.PORTFOLIO = {
   },
 
   skills: [
-    { group: "Languages",      items: ["Python", "JavaScript", "Lua", "C++", "HTML / CSS"] },
+    { group: "Languages",      items: ["Python", "JavaScript", "TypeScript", "Lua", "C++", "HTML / CSS"] },
     { group: "Web & Runtime",  items: ["Node", "Express", "PWA / Service Workers", "Pygame"] },
     { group: "Hardware & IoT", items: ["Arduino", "Raspberry Pi", "HC-SR04", "Servos & OLED", "3D Printing"] },
     { group: "Security & Linux", items: ["Arch · Hyprland", "Debian", "Docker", "WireGuard", "Wireshark · Nmap", "Bettercap · Kali", "OSINT"] },
